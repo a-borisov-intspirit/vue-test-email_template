@@ -1,4 +1,4 @@
-# test1
+# Vue email template(test task)
 
 ## Project setup
 ```
